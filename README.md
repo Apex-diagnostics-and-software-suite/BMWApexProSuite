@@ -1,6 +1,6 @@
 # ⚡ BMW Bavarian Apex Suite v3.1
 
-> **CipherBlaze — Vibecode & Heavy Thinking Project** — Unified 64-Bit Pure Rust BMW Diagnostic, Coding, Telemetry, Translation, Database & Engineering Suite built on Slint Native Retained-Mode GUI with static CRT linking (zero external `libunwind.dll` or runtime dependencies).
+> **CipherBlaze — Vibecode & Heavy Thinking Project** — Unified 64-Bit Pure Rust BMW Diagnostic, Coding, Telemetry, Translation, Database & Engineering Suite built on Slint Native Retained-Mode GUI with static CRT linking
 
 ☕ **Support on Ko-fi:** [https://ko-fi.com/F0T028FQJQ](https://ko-fi.com/F0T028FQJQ)
 
