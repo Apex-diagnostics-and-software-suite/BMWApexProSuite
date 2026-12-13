@@ -1,5 +1,17 @@
 # Changelog — BMW Bavarian Apex Suite
 
+## [3.1.2-beta.1] — 2026-12-13
+
+### Added & Improved (J2534 PassThru, CoreXS 5H505 & UTF-8)
+- **J2534 PassThru (`STD:PASSTHRUD`) in Apex Link:**
+  - Auto-detects installed 32-bit (`WOW6432Node`) & 64-bit (`PassThruSupport.04.04`) J2534 drivers from the Windows Registry with SearchableComboBox selection and 1-click `EDIABAS.INI` switching.
+  - Added **Transport Selector**: `USB (Direct)`, `WiFi (WLAN / DoIP)`, and `Bluetooth (BT SPP)`.
+  - Added **Parallel API & Port Scanner (`🔎 Skanna API & Portar`)**: inspects all 14 J2534 DLL exports (both 32-bit and 64-bit DLLs), reads supported registry bus protocols (`CAN`, `ISO15765`, `ISO14230`, `ISO9141`, `J1850`, `SCI`), scans WiFi/DoIP/VCI ports (`80`, `443`, `427`, `2534`, `5000`, `5001`, `6801`, `8080`, `13400`, `50160`) in parallel (~250ms), and lists Bluetooth SPP / USB COM ports.
+  - Added **⚡ Probe VBATT & Ver**: calls `PassThruOpen`, `PassThruReadVersion`, and `PassThruIoctl(READ_VBATT)` on 64-bit J2534 DLLs (and reports 32-bit compatibility for INPA/NCS/WinKFP).
+  - Added **Dynamic Adapter Web-UI & Config Tool Buttons**: automatically shows the adapter's Web-UI button (e.g. `CoreXS Web-Interface` at `192.168.38.100`) and registered `ConfigApplication` tool (e.g. `CoreXSConfig.exe`) only when available.
+- **UTF-8 & Swedish Localization Fixes:**
+  - Restored clean UTF-8 encoding across all 7 `.slint` UI definitions and added Swedish translations in `link.slint`.
+
 ## [3.1.1] — 2026-11-29
 
 ### Added
